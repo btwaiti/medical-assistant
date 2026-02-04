@@ -1,5 +1,7 @@
 # Healthcare RAG Chatbot
 
+<img width="1849" height="958" alt="Screenshot 2026-02-03 185933" src="https://github.com/user-attachments/assets/b843a31c-fffb-4ebb-a74a-2a8be1388624" />
+
 A medical assistant chatbot with Role-Based Access Control (RBAC) and Retrieval-Augmented Generation (RAG).
 
 ## Features
